@@ -1,6 +1,6 @@
-Cloud and platform engineering — AWS and GCP, Kubernetes, infrastructure as code,
-observability. Lately multi-account AWS platforms, EKS, and the data layer underneath
-them: PostgreSQL/TimescaleDB, BigQuery, time-series ingestion and freshness monitoring.
+Cloud, DevOps and platform engineering — AWS and GCP, Kubernetes, infrastructure as code,
+CI/CD, observability. Multi-account cloud platforms, container orchestration, and the data
+and ingestion layers underneath them.
 
 The same work applied to ML systems — pipelines, feature contracts, model promotion,
 serving, drift monitoring. The parts of ML that are mostly infrastructure problems.
