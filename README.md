@@ -7,8 +7,7 @@ Most of it is commercial and not public. This is the part that could be.
 ### Fraud detection on IEEE-CIS, in two repositories
 
 Deciding which columns a model may see is ad-hoc work a person drives. Training, gating and
-scoring repeat on every retrain. A feature contract is the specification the first signs and
-the second executes — stamped onto the model, and the scoring job refuses to run when the
+scoring repeat on every retrain. A feature contract is the specification that the analysis signs and the pipeline executes  — stamped onto the model, and the scoring job refuses to run when the
 file on disk disagrees.
 
 **[ieee-cis-fraud-detection-eda](https://github.com/jjabuk/ieee-cis-fraud-detection-eda)** —
@@ -23,7 +22,3 @@ the pipeline itself. What survived and what did not is in
 [MEASUREMENTS.md](https://github.com/jjabuk/fraud-detection-mlops/blob/main/docs/MEASUREMENTS.md).
 
 Public dataset. Neither has ever scored a live payment.
-
----
-
-Wrocław, PL · [LinkedIn](https://www.linkedin.com/in/jakub-jewloszewicz-07478693/)
